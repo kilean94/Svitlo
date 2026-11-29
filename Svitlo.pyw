@@ -1,0 +1,9 @@
+"""Запуск: двойной клик по этому файлу (окно консоли не появляется)."""
+import sys
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+
+from app.main import run  # noqa: E402
+
+run()
